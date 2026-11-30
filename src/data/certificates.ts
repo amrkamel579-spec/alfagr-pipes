@@ -11,7 +11,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2027-01-14",
     scope: "Design, manufacture and supply of UPVC pipes and fittings for water supply, irrigation, drainage and sewerage applications",
     scopeAr: "تصميم وتصنيع وتوريد أنابيب ووصلات UPVC لإمدادات المياه والري والصرف الصحي",
-    image: "/images/certificates/iso-9001.jpg",
+    image: "/images/certificates/iso-9001.svg",
     pdfUrl: "/pdfs/iso-9001-certificate.pdf",
   },
   {
@@ -24,7 +24,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2027-01-14",
     scope: "Environmental management for UPVC pipes manufacturing operations",
     scopeAr: "الإدارة البيئية لعمليات تصنيع أنابيب UPVC",
-    image: "/images/certificates/iso-14001.jpg",
+    image: "/images/certificates/iso-14001.svg",
     pdfUrl: "/pdfs/iso-14001-certificate.pdf",
   },
   {
@@ -37,7 +37,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2027-01-14",
     scope: "OH&S management for UPVC pipes manufacturing facility",
     scopeAr: "إدارة الصحة والسلامة المهنية لمنشأة تصنيع أنابيب UPVC",
-    image: "/images/certificates/iso-45001.jpg",
+    image: "/images/certificates/iso-45001.svg",
     pdfUrl: "/pdfs/iso-45001-certificate.pdf",
   },
   {
@@ -50,7 +50,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2026-05-31",
     scope: "UPVC pipes for water supply and sewerage per Egyptian Standards",
     scopeAr: "أنابيب UPVC لإمدادات المياه والصرف الصحي وفق المواصفات المصرية",
-    image: "/images/certificates/egyptian-standard.jpg",
+    image: "/images/certificates/egyptian-standard.svg",
     pdfUrl: "/pdfs/egyptian-standard-certificate.pdf",
   },
   {
@@ -63,7 +63,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2026-03-09",
     scope: "UPVC pipes for water supply per DIN 8061/8062",
     scopeAr: "أنابيب UPVC لإمدادات المياه وفق DIN 8061/8062",
-    image: "/images/certificates/din-cert.jpg",
+    image: "/images/certificates/din-cert.svg",
     pdfUrl: "/pdfs/din-cert-certificate.pdf",
   },
   {
@@ -76,7 +76,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2025-11-19",
     scope: "UPVC pipes for water supply per BS 3505 and drainage per BS 4346",
     scopeAr: "أنابيب UPVC لإمدادات المياه وفق BS 3505 والصرف وفق BS 4346",
-    image: "/images/certificates/bsi-kitemark.jpg",
+    image: "/images/certificates/bsi-kitemark.svg",
     pdfUrl: "/pdfs/bsi-kitemark-certificate.pdf",
   },
   {
@@ -89,7 +89,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2026-08-31",
     scope: "UPVC sewer pipes per ASTM D3034 and F679",
     scopeAr: "أنابيب صرف UPVC وفق ASTM D3034 و F679",
-    image: "/images/certificates/astm-compliance.jpg",
+    image: "/images/certificates/astm-compliance.svg",
     pdfUrl: "/pdfs/astm-compliance-certificate.pdf",
   },
   {
@@ -102,7 +102,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2028-05-14",
     scope: "UPVC pipes and fittings approved for use with potable water in UK",
     scopeAr: "أنابيب ووصلات UPVC معتمدة للاستخدام مع مياه الشرب في المملكة المتحدة",
-    image: "/images/certificates/wras-approval.jpg",
+    image: "/images/certificates/wras-approval.svg",
     pdfUrl: "/pdfs/wras-approval-certificate.pdf",
   },
   {
@@ -115,7 +115,7 @@ export const certificates: Certificate[] = [
     expiryDate: "2027-01-31",
     scope: "UPVC pipes for water supply per SASO standards",
     scopeAr: "أنابيب UPVC لإمدادات المياه وفق معايير ساسو",
-    image: "/images/certificates/ksa-saso.jpg",
+    image: "/images/certificates/ksa-saso.svg",
     pdfUrl: "/pdfs/ksa-saso-certificate.pdf",
   },
 ];

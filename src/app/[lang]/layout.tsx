@@ -96,7 +96,7 @@ export default async function RootLayout({ params, children }: Props) {
               "@type": "Organization",
               name: locale === "en" ? "Al Fagr for Plastic Pipe Manufacturing & Agricultural Supplies" : "شركة الفجر لصناعة المواسير البلاستيك ومستلزمات الزراعة",
               url: "https://www.AlfagrPipes.com",
-              logo: "https://www.AlfagrPipes.com/images/logo.png",
+              logo: "https://www.AlfagrPipes.com/images/logo.svg",
               sameAs: [
                 "https://www.facebook.com/AlFagrPipes",
                 "https://www.youtube.com/@AlFagrPipes",

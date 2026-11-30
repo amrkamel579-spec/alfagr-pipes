@@ -23,7 +23,7 @@ The project is scheduled for completion by Q4 2024, with all pipes manufactured 
 
 من المقرر الانتهاء من المشروع بحلول الربع الرابع من 2024، مع تصنيع جميع الأنابيب في مصنعنا الحديث في الصالحية الجديدة.`,
     date: "2024-03-15",
-    image: "/images/news/ksa-export.jpg",
+    image: "/images/news/ksa-export.svg",
     category: "Export News",
     categoryAr: "أخبار التصدير",
   },
@@ -45,7 +45,7 @@ The New Administrative Capital represents Egypt's vision for the future, and we 
 
 تمثل العاصمة الإدارية الجديدة رؤية مصر للمستقبل، ونحن فخورون بالمساهمة في بنيتها التحتية المستدامة.`,
     date: "2024-01-20",
-    image: "/images/news/new-capital.jpg",
+    image: "/images/news/new-capital.svg",
     category: "Projects",
     categoryAr: "مشاريع",
   },
@@ -75,7 +75,7 @@ The audit highlighted our continuous improvement initiatives, including energy e
 
 أبرز التدقيق مبادرات التحسين المستمر لدينا، بما في ذلك ترقيات كفاءة الطاقة في مصنع الصالحية وإجراءات ضبط الجودة المحسنة.`,
     date: "2024-02-10",
-    image: "/images/news/iso-recertification.jpg",
+    image: "/images/news/iso-recertification.svg",
     category: "Certifications",
     categoryAr: "الشهادات",
   },
@@ -109,7 +109,7 @@ This investment of over EGP 200 million reflects our confidence in the growing d
 
 يعكس هذا الاستثمار الذي يزيد عن 200 مليون جنيه مصري ثقتنا في الطلب المتزايد على حلول أنابيب UPVC عالية الجودة في مصر وأسواق التصدير.`,
     date: "2023-11-05",
-    image: "/images/news/factory-expansion.jpg",
+    image: "/images/news/factory-expansion.svg",
     category: "Company News",
     categoryAr: "أخبار الشركة",
   },
@@ -147,7 +147,7 @@ The program aligns with Egypt Vision 2030 and UN Sustainable Development Goals.`
 
 يتماشى البرنامج مع رؤية مصر 2030 وأهداف الأمم المتحدة للتنمية المستدامة.`,
     date: "2023-06-05",
-    image: "/images/news/sustainability.jpg",
+    image: "/images/news/sustainability.svg",
     category: "Sustainability",
     categoryAr: "الاستدامة",
   },

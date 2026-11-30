@@ -10,7 +10,7 @@ export const products: Product[] = [
     shortDescriptionAr: "أنابيب UPVC لأنظمة إمداد المياه والري، متوافقة مع معايير DIN 8061/8062. متاحة بتصنيفات ضغط 4، 6، 10، 16 بار.",
     description: "Al Fagr UPVC pipes for water supply and irrigation are manufactured according to DIN 8061/8062 standards. These pipes offer the highest long-term hydrostatic strength of any major thermoplastic used for piping. They are lightweight, corrosion-resistant, and have a service life exceeding 50 years under proper installation conditions.",
     descriptionAr: "يتم تصنيع أنابيب الفجر UPVC لإمدادات المياه والري وفقاً لمعايير DIN 8061/8062. توفر هذه الأنابيب أعلى قوة هيدروستاتيكية طويلة المدى بين جميع المواد الحرارية البلاستيكية الرئيسية المستخدمة في الأنابيب. وهي خفيفة الوزن، مقاومة للتآكل، وتتمتع بعمر خدمة يتجاوز 50 عاماً تحت ظروف التركيب المناسبة.",
-    image: "/images/products/water-supply-din.jpg",
+    image: "/images/products/water-supply-din.svg",
     category: "Water Supply & Irrigation",
     categoryAr: "إمداد المياه والري",
     specifications: [
@@ -47,7 +47,7 @@ export const products: Product[] = [
     shortDescriptionAr: "أنابيب UPVC مصنعة وفق المعيار البريطاني BS 3505 لإمداد المياه والري. قوة عالية ومتانة.",
     description: "Al Fagr UPVC pipes for water supply and irrigation manufactured to British Standard BS 3505. These pipes provide excellent chemical resistance, smooth bore for optimal flow characteristics, and are suitable for both above-ground and buried installations.",
     descriptionAr: "أنابيب الفجر UPVC لإمدادات المياه والري مصنعة وفقاً للمعيار البريطاني BS 3505. توفر هذه الأنابيب مقاومة كيميائية ممتازة، وسطح داخلي أملس لخصائص تدفق مثالية، ومناسبة للتركيب فوق الأرض وداخلها.",
-    image: "/images/products/water-supply-bs.jpg",
+    image: "/images/products/water-supply-bs.svg",
     category: "Water Supply & Irrigation",
     categoryAr: "إمداد المياه والري",
     specifications: [
@@ -81,7 +81,7 @@ export const products: Product[] = [
     shortDescriptionAr: "أنابيب UPVC لأنظمة الصرف الصحي بالجاذبية. مقاومة كيميائية ممتازة وسطح داخلي أملس لتدفق مثالي.",
     description: "Al Fagr UPVC drainage and sewerage pipes designed for gravity flow applications. These pipes feature high ring stiffness, excellent chemical resistance to sewage and industrial effluents, and smooth bore preventing blockages. Ideal for municipal sewerage, industrial drainage, and storm water systems.",
     descriptionAr: "أنابيب الفجر UPVC للصرف الصحي مصممة لتطبيقات التدفق بالجاذبية. تتميز هذه الأنابيب بصلابة دائرية عالية، ومقاومة كيميائية ممتازة لمياه الصرف الصحي والنفايات الصناعية، وسطح داخلي أملس يمنع الانسداد. مثالية لأنظمة الصرف الصحي البلدية، والصرف الصناعي، ومياه الأمطار.",
-    image: "/images/products/drainage-gravity.jpg",
+    image: "/images/products/drainage-gravity.svg",
     category: "Drainage & Sewerage",
     categoryAr: "الصرف الصحي",
     specifications: [
@@ -117,7 +117,7 @@ export const products: Product[] = [
     shortDescriptionAr: "أنابيب صرف صحي UPVC متوافقة مع المواصفات القياسية المصرية للمشاريع البلدية المحلية.",
     description: "Al Fagr sewerage pipes manufactured to meet Egyptian Standard specifications for drainage and sewerage applications. These pipes are designed for the local market requirements and conditions, offering reliable performance in Egyptian soil and climate conditions.",
     descriptionAr: "أنابيب الصرف الصحي من الفجر مصنعة لتلبية مواصفات المعيار المصري لتطبيقات الصرف الصحي. صُممت هذه الأنابيب لمتطلبات وظروف السوق المحلي، وتقدم أداءً موثوقاً في ظروف التربة والمناخ المصري.",
-    image: "/images/products/sewerage-egyptian.jpg",
+    image: "/images/products/sewerage-egyptian.svg",
     category: "Drainage & Sewerage",
     categoryAr: "الصرف الصحي",
     specifications: [
@@ -151,7 +151,7 @@ export const products: Product[] = [
     shortDescriptionAr: "أنابيب صرف صحي UPVC مصنعة وفق معايير ASTM D3034 و F679 للمشاريع الدولية.",
     description: "Al Fagr UPVC sewerage pipes compliant with ASTM D3034 (for diameters 4-15 inch) and ASTM F679 (for diameters 18-27 inch). These pipes meet international standards for gravity sewer applications and are suitable for export markets and international projects.",
     descriptionAr: "أنابيب الفجر UPVC للصرف الصحي متوافقة مع ASTM D3034 (للأقطار 4-15 بوصة) و ASTM F679 (للأقطار 18-27 بوصة). تلبي هذه الأنابيب المعايير الدولية لتطبيقات الصرف بالجاذبية ومناسبة للأسواق التصديرية والمشاريع الدولية.",
-    image: "/images/products/sewerage-astm.jpg",
+    image: "/images/products/sewerage-astm.svg",
     category: "Drainage & Sewerage",
     categoryAr: "الصرف الصحي",
     specifications: [
@@ -188,7 +188,7 @@ export const products: Product[] = [
     shortDescriptionAr: "أنابيب قنوات UPVC للاتصالات وحماية الكابلات. سطح داخلي أملس لسحب الكابلات بسهولة.",
     description: "Al Fagr UPVC telephone duct pipes designed for underground telecommunications cable protection. These ducts provide excellent mechanical protection for fiber optic and copper cables, with smooth interior walls for easy cable installation and pulling. Available in multiple configurations for single or multiple duct installations.",
     descriptionAr: "أنابيب قنوات الهاتف من الفجر UPVC مصممة لحماية كابلات الاتصالات تحت الأرض. توفر هذه القنوات حماية ميكانيكية ممتازة لكابلات الألياف البصرية والنحاسية، مع جدران داخلية ناعمة لتركيب وسحب الكابلات بسهولة. متاحة بتكوينات متعددة لتركيبات القنوات المفردة أو المتعددة.",
-    image: "/images/products/telephone-duct.jpg",
+    image: "/images/products/telephone-duct.svg",
     category: "Telecom & Electrical",
     categoryAr: "الاتصالات والكهرباء",
     specifications: [
